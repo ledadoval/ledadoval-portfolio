@@ -1,0 +1,8 @@
+/* Celestial Tech — change colors and type here. */
+:root{
+--bg:#19132B;--surface:#241B3A;--surface2:#302345;--surface3:#372953;
+--ink:#F3EFFF;--heading:#F1EAFF;--accent:#BDA9FF;--muted:#D0C6E4;
+--line:#564773;--onaccent:#19132B;--tile-fg:#F5F1FF;
+--tile-0:#61457D;--tile-1:#4E5B83;--tile-2:#454154;--tile-3:#765D37;
+--tile-4:#713852;--tile-5:#345C70;--tile-6:#356B65;
+--spark:#A9EFDE;color-scheme:dark;--display:'Space Grotesk',sans-serif;--body:'IBM Plex Sans',sans-serif;--display-weight:700;--track:-.065em;--hero-size:clamp(46px,6.65vw,92px)}
